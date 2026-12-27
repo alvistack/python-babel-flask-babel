@@ -1,0 +1,5 @@
+python-flask-babel source: file-without-copyright-information
+python-flask-babel source: no-debian-changes
+python-flask-babel source: source-contains-prebuilt-windows-binary
+python-flask-babel source: source-is-missing
+python-flask-babel source: source-package-encodes-python-version
